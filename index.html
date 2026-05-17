@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory game</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="memory-game">
+    <header class="game__header">
+        <h1>Memory game</h1>
+
+        <section class="game__stats">
+            <div class="stat">
+                <span class="label">Moves</span>
+                <output class="value moves">0</output>
+            </div>
+            <div class="stat">
+                <span class="label">Matches</span>
+                <output class="value matches">0 / 0</output>
+            </div>
+        </section>
+    </header>
+    <main>
+        <ul class="game__grid"></ul>
+        <button class="game__reset">New Game</button>
+    </main>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>
